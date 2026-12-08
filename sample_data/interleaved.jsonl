@@ -1,0 +1,9 @@
+{"op":"open","session":"east","call":"7","checkpoints":[1]}
+{"op":"open","session":"west","call":"7","checkpoints":[1]}
+{"op":"delta","session":"west","call":"7","hex":"225c7544383344"}
+{"op":"delta","session":"east","call":"7","hex":"22e4b8ad"}
+{"op":"delta","session":"west","call":"7","hex":"5c7544453432"}
+{"op":"delta","session":"west","call":"7","hex":"22"}
+{"op":"end","session":"west","call":"7"}
+{"op":"delta","session":"east","call":"7","hex":"22"}
+{"op":"end","session":"east","call":"7"}
